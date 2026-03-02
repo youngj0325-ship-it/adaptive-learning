@@ -2,5 +2,5 @@ streamlit>=1.28.0
 PyMuPDF>=1.23.0
 Pillow>=10.0.0
 pytesseract>=0.3.10
-anthropic>=0.39.0
-hashlib-additional>=1.0.1
+google-generativeai>=0.8.0
+requests>=2.31.0
